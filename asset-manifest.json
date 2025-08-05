@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/https/hmbabukur.github.io/customer-order-managements-latest/static/css/main.d58596ca.css",
+    "main.js": "/https/hmbabukur.github.io/customer-order-managements-latest/static/js/main.bddc27f2.js",
+    "index.html": "/https/hmbabukur.github.io/customer-order-managements-latest/index.html",
+    "main.d58596ca.css.map": "/https/hmbabukur.github.io/customer-order-managements-latest/static/css/main.d58596ca.css.map",
+    "main.bddc27f2.js.map": "/https/hmbabukur.github.io/customer-order-managements-latest/static/js/main.bddc27f2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d58596ca.css",
+    "static/js/main.bddc27f2.js"
+  ]
+}
