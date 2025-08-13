@@ -1,5 +1,5 @@
 import React, {useState} from 'react'
-import CommandMenu from '../SideBar/CommandMenu'
+import CommandMenu from '../SideBar/CommandMenu/CommandMenu'
 
 function Dashboard() {
     const [open, setOpen] = useState(false)

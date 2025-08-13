@@ -1,6 +1,6 @@
 import { Command } from 'cmdk'
 import React, {useEffect} from 'react'
-import Route from './Route'
+import Route from '../RouteSelect/Route'
 import {Tag} from 'lucide-react'
 
 function CommandMenu({open, setOpen}) {
@@ -12,7 +12,7 @@ function CommandMenu({open, setOpen}) {
         setOpen((open) => !open);
       }
     };
-
+ 
     document.addEventListener('keydown', down)
     return () => document.removeEventListener('keydown', down)
   }, [])
@@ -22,7 +22,7 @@ function CommandMenu({open, setOpen}) {
       open={open} 
       onOpenChange={setOpen} 
       label="Global Command Menu"
-      className='fixed inset-0 bg-stone-400 backdrop-blur-sm z-50'
+      className='fixed inset-0 bg-transparent backdrop-blur-sm   z-50'
 
       onClick={() => setOpen(false)}
     >

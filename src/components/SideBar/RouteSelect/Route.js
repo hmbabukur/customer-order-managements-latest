@@ -1,6 +1,6 @@
 import React from 'react'
 import { ChevronDown, ChevronUp } from 'lucide-react'
-import ChevronIcon from './ChevronIcon'
+import ChevronIcon from '../Icon/ChevronIcon'
 
 function Route({Icon, title, selected, onClick, chevron, hideChevron, variant}) {
   return (

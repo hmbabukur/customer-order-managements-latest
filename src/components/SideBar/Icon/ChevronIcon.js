@@ -2,10 +2,7 @@ import React from 'react'
 import { ChevronRight } from 'lucide-react'
 
 function ChevronIcon() {
-    return (
-        <div>
-            <ChevronRight className='size-4' />
-        </div>
-    )
+    return <ChevronRight className="size-4" />;
 }
+
 export default ChevronIcon
