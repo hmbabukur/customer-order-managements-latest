@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/customer-order-managements-latest/static/css/main.d58596ca.css",
-    "main.js": "/customer-order-managements-latest/static/js/main.bddc27f2.js",
+    "main.css": "/customer-order-managements-latest/static/css/main.b3b8e49c.css",
+    "main.js": "/customer-order-managements-latest/static/js/main.62ac9a4b.js",
     "index.html": "/customer-order-managements-latest/index.html",
-    "main.d58596ca.css.map": "/customer-order-managements-latest/static/css/main.d58596ca.css.map",
-    "main.bddc27f2.js.map": "/customer-order-managements-latest/static/js/main.bddc27f2.js.map"
+    "main.b3b8e49c.css.map": "/customer-order-managements-latest/static/css/main.b3b8e49c.css.map",
+    "main.62ac9a4b.js.map": "/customer-order-managements-latest/static/js/main.62ac9a4b.js.map"
   },
   "entrypoints": [
-    "static/css/main.d58596ca.css",
-    "static/js/main.bddc27f2.js"
+    "static/css/main.b3b8e49c.css",
+    "static/js/main.62ac9a4b.js"
   ]
 }
